@@ -15,11 +15,11 @@
 
 📌 전체 목록은 [`index.md`](index.md)에서 확인할 수 있습니다.
 
-### 수록 현황 (2026.11 기준 · 85건)
+### 수록 현황 (2026.12 기준 · 86건)
 
 | 구분 | 건수 | 위치 |
 |---|---|---|
-| 수상 상장 | 25 | `evidence/awards/` |
+| 수상 상장 | 26 | `evidence/awards/` |
 | 자격 · 인증 | 8 | `evidence/certificates/` |
 | 교육 · 훈련 이수증 | 35 | `evidence/training/` |
 | 활동 · 참여 증빙 | 6 | `evidence/participation/` |
