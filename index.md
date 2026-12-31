@@ -3,7 +3,7 @@
 포트폴리오([info.yeopeva.me](https://info.yeopeva.me))에 실린 항목의 근거 자료를 한곳에 모았습니다.
 각 행의 **포트폴리오** 링크를 누르면 그 자료가 어떤 항목의 근거인지 확인할 수 있습니다.
 
-**총 86건 · 10,849 KB.** 전부 마스킹본이며 원본(무마스킹)은 올리지 않습니다 — 정책은 [README](README.md)에 있습니다.
+**총 87건 · 10,951 KB.** 전부 마스킹본이며 원본(무마스킹)은 올리지 않습니다 — 정책은 [README](README.md)에 있습니다.
 
 | 구분 | 건수 | 위치 |
 |---|---|---|
@@ -11,7 +11,7 @@
 | 자격 · 인증 | 8 | `evidence/certificates/` |
 | 교육과정 이수증 | 4 | `evidence/training/` |
 | 단기 교육 · 훈련 수료증 | 31 | `evidence/training/` |
-| 활동 · 참여 증빙 | 6 | `evidence/participation/` |
+| 활동 · 참여 증빙 | 7 | `evidence/participation/` |
 | 논문 제목 · 요약 캡처 | 6 | `reports/papers/` |
 | 분석 화면 캡처 | 4 | `reports/figures/` |
 | 분석 보고서 발췌 | 1 | `reports/` |
@@ -113,9 +113,9 @@ KISA·국방부·NIPA·OSSCA·정보보호영재교육원 등 단기 교육 수�
 | 그 외 교육·훈련 이수 내역 | [`ossca-2025-git-redis.jpg`](evidence/training/ossca-2025-git-redis.jpg) | 오픈소스 컨트리뷰션 아카데미 — Git 활용 및 Redis 증빙 이미지 | 114 KB | [보기](https://info.yeopeva.me/education/other-training.html) |
 | 그 외 교육·훈련 이수 내역 | [`solian-2017-peer-counseling.jpg`](evidence/training/solian-2017-peer-counseling.jpg) | 솔리언 또래상담 프로그램 증빙 이미지 | 130 KB | [보기](https://info.yeopeva.me/education/other-training.html) |
 
-## 활동 · 참여 증빙 (6건)
+## 활동 · 참여 증빙 (7건)
 
-멘토·운영위원·모니터링단 활동의 기관 발급 확인서입니다.
+멘토·산학겸임교사·운영위원·모니터링단 활동의 기관 발급 확인서입니다.
 
 | 항목 | 자료 | 설명 | 크기 | 포트폴리오 |
 |---|---|---|---|---|
@@ -125,6 +125,7 @@ KISA·국방부·NIPA·OSSCA·정보보호영재교육원 등 단기 교육 수�
 | 그 외 활동 내역 | [`act_privacy-monitoring-2024.jpg`](evidence/participation/act_privacy-monitoring-2024.jpg) | 개인정보 불법유통 대응 대학생 모니터링단 증빙 이미지 | 485 KB | [보기](https://info.yeopeva.me/experience/other-activities.html) |
 | 부산소프트웨어마이스터고 | [`busan-2025-activity.jpg`](evidence/participation/busan-2025-activity.jpg) | 활동확인서 · 2025.04.03 – 2025.11.27 | 98 KB | [보기](https://info.yeopeva.me/experience/busan-mentor.html) |
 | 부산소프트웨어마이스터고 | [`busan-2025-participation.jpg`](evidence/participation/busan-2025-participation.jpg) | 참가확인서 · 2025.11.27 최종 발표회 심사 | 97 KB | [보기](https://info.yeopeva.me/experience/busan-mentor.html) |
+| 부산소프트웨어마이스터고 | [`busan-career-certificate.jpg`](evidence/participation/busan-career-certificate.jpg) | 산학겸임교사 경력증명서 · 2026.12.31 발급 | 102 KB | [보기](https://info.yeopeva.me/experience/busan-mentor.html) |
 
 ## 논문 제목 · 요약 캡처 (6건)
 
